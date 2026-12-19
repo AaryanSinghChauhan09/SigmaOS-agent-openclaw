@@ -1,6 +1,6 @@
 ---
 name: sigmaos-agent-openclaw-maintenance
-description: Maintain SigmaOS-agent-openclaw (system): GitHub description is a placeholder; component scope remains unclassified.
+description: "Maintain SigmaOS-agent-openclaw (system): GitHub description is a placeholder; component scope remains unclassified."
 ---
 
 # SigmaOS-agent-openclaw Maintenance & Parity Skill
