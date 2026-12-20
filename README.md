@@ -1,6 +1,6 @@
 # SigmaOS-agent-openclaw
 
-GitHub description is a placeholder; component scope remains unclassified.
+OpenClaw integration.
 
 - **Category:** System Services
 - **Engine:** service_daemon
